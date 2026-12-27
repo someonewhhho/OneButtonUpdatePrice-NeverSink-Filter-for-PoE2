@@ -1,0 +1,58 @@
+.fb-auto-sort-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 6px 0 8px;
+  font-family: inherit;
+}
+
+.fb-auto-sort-btn {
+  padding: 5px 14px;
+  border: 1px solid #4a76b8;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #1b3668 0%, #0f2247 100%);
+  color: #f0e6d2;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.08s ease;
+}
+
+.fb-auto-sort-btn:hover {
+  background: linear-gradient(180deg, #274a8a 0%, #173061 100%);
+  border-color: #d4b06a;
+  color: #ffffff;
+}
+
+.fb-auto-sort-btn:active {
+  transform: translateY(1px);
+}
+
+.fb-auto-sort-btn.is-running {
+  background: linear-gradient(180deg, #7a2626 0%, #4d1515 100%);
+  border-color: #d96b6b;
+}
+
+.fb-auto-sort-status {
+  font-size: 12px;
+  color: #b8c4d9;
+  min-height: 16px;
+}
+
+.fb-auto-sort-status.is-working {
+  color: #f0c969;
+}
+
+.fb-auto-sort-status.is-done {
+  color: #6ee07f;
+  font-weight: 600;
+}
+
+.fb-auto-sort-status.is-warn {
+  color: #f5b041;
+}
+
+.fb-auto-sort-status.is-error {
+  color: #ff6b6b;
+}
