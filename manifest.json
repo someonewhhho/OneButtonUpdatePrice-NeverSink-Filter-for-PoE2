@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "OneButtonUpdatePrice - FilterBlade (PoE 2)",
+  "version": "1.0.0",
+  "description": "Adds an \"Update Prices\" button that automatically triggers Naive Price Sort across all sections inside Currency & Rewards on FilterBlade (PoE 2).",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.filterblade.xyz/*",
+        "https://filterblade.xyz/*"
+      ],
+      "js": ["main-world.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.filterblade.xyz/*",
+        "https://filterblade.xyz/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
