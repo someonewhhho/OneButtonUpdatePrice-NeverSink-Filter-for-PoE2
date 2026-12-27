@@ -39,6 +39,7 @@ Designed for use with [NeverSink-Filter-for-PoE2](https://github.com/NeverSinkDe
 2. Click the **Update Prices** button directly under **Currency & Rewards**.
 3. Wait until the status reads **Done! Updated: 8** (or click **Stop** at any time to abort).
 4. Review your tiers and save/export your filter as usual.
+<img width="1485" height="547" alt="image" src="https://github.com/user-attachments/assets/351fc969-bc6c-47f3-a46a-84c1f0eb0878" />
 
 ## Project Structure
 
